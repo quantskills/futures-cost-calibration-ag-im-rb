@@ -74,7 +74,7 @@ cd 01_研究交付
 python analyze_recon.py           # 逐笔对账 / 分品种校准 / 结算对账 / 成本区间
 python build_report.py            # 重建 报告.md
 python build_conditions_check.py  # 四项核心条件核对表
-python cost_multi_product.py      # 三品种成本区间（需 E:\期货数据 分钟数据）
+python cost_multi_product.py      # 三品种成本区间（需 <DATA_ROOT> 分钟数据）
 python xcheck_im_repricing.py     # IM 重定价交叉验证
 ```
 

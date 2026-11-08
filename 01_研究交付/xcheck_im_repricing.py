@@ -8,7 +8,7 @@
 所以净收益可精确重算，无需重跑回测信号：
   net = gross_pnl - slip_ticks*tick*mult*(2 legs) - f_open*|entry_raw|*mult - f_close*|exit_raw|*mult
 
-数据：E:/QUANTSTUDIO/.audit4/frozen_backup/oos_trades.csv（134 笔，冻结口径）
+数据：<WORKSPACE>/.audit4/frozen_backup/oos_trades.csv（134 笔，冻结口径）
 """
 import json
 import os
@@ -16,7 +16,10 @@ import os
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = r"E:\QUANTSTUDIO\.audit4\frozen_backup\oos_trades.csv"
+# 交叉验证输入（外部 IM 研究的冻结 OOS 逐笔）：优先环境变量 QS_OOS_TRADES，
+# 否则取工作区相对路径 <workspace>/.audit4/frozen_backup/oos_trades.csv
+SRC = (os.environ.get("QS_OOS_TRADES")
+       or os.path.join(os.path.dirname(HERE), ".audit4", "frozen_backup", "oos_trades.csv"))
 IM_MULT, IM_TICK = 200.0, 0.2
 
 SCENARIOS = {

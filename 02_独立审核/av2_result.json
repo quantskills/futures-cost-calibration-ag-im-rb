@@ -10,13 +10,13 @@
   {
    "script": "build_report.py",
    "exit_code": 0,
-   "stdout_head": "report written: <WORKSPACE>\\AG�ɽ��ɱ�����У׼\\����.md holdout_complete= True\n",
+   "stdout_head": "report written: <WORKSPACE>/AG�ɽ��ɱ�����У׼\\����.md holdout_complete= True\n",
    "stderr_head": ""
   },
   {
    "script": "build_conditions_check.py",
    "exit_code": 0,
-   "stdout_head": "written: <WORKSPACE>\\AG�ɽ��ɱ�����У׼\\review\\������������˶Ա�.md\nconditions: {'c1': True, 'c2': True, 'c3': True, 'c4': True} closed: 4\nself-checks failed: none\n",
+   "stdout_head": "written: <WORKSPACE>/AG�ɽ��ɱ�����У׼\\review\\������������˶Ա�.md\nconditions: {'c1': True, 'c2': True, 'c3': True, 'c4': True} closed: 4\nself-checks failed: none\n",
    "stderr_head": ""
   }
  ],

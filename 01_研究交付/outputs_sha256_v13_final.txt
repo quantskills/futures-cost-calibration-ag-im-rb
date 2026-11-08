@@ -1,5 +1,5 @@
 # v13 FINAL（2026-11-06 21:05 L6 平昨成交，四项核心条件 4/4 闭环，verdict=PASS）
-# 平台侧：E:/QUANTSTUDIO fly/cost_rates.json + fly/trade_filters.py + fly/contest.py + src/fly-service.ts + test_cost_rates.py
+# 平台侧：<REPO_ROOT> fly/cost_rates.json + fly/trade_filters.py + fly/contest.py + src/fly-service.ts + test_cost_rates.py
 b72e7469fbea63aeb805714604f85e3556eddd8ff4b89517eaf4e42d3882a81c *PREREG_addendum_v2.md
 3939e5217f88f8d9adb0fd28ac74e111e4492f065c827cf8c3b691f21bdb393e *analyze_recon.py
 f702940b0b9fbce2a28d3efddab6af26b78a088f4d54653c95078936a2167675 *build_report.py

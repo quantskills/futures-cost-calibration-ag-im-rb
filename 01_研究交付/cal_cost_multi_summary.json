@@ -2,7 +2,7 @@
  "generated_for": "官方任务新增研究：跨品种成本区间",
  "method": "Roll 隐含半价差（同研究 A）+ 柜台实测往返费率",
  "rate_source": "本研究报告 §6a 实测（AG 万1.02 / IM 万0.48 / RB 万2.02 往返）",
- "data": "E:/期货数据/{prod}/1min_dominant.parquet（20211106~20261106 日盘）",
+ "data": "<DATA_ROOT>/{prod}/1min_dominant.parquet（20211106~20261106 日盘）",
  "products": {
   "AG": {
    "multiplier": 15.0,

@@ -24,7 +24,7 @@
 
 ## §3 执行与护栏（recon3）
 
-- 执行器 `<HOME>\<CLI_HOME>\recon3\recon3_run.py`：修复 recon2 的 F4 缺陷——`order_failed/unparsable` 分支**强制复查柜台**（`trades --count 20` + `positions`），发现成交按回执入账、委托在途记 ambiguous 告警，绝不重发（与 fly-integration.md"提交结果不明时先核对，不重发"一致）。
+- 执行器 `<CLI_HOME>/recon3\recon3_run.py`：修复 recon2 的 F4 缺陷——`order_failed/unparsable` 分支**强制复查柜台**（`trades --count 20` + `positions`），发现成交按回执入账、委托在途记 ambiguous 告警，绝不重发（与 fly-integration.md"提交结果不明时先核对，不重发"一致）。
 - 护栏沿用 recon2：行情新鲜度（20 秒 volume 变化）、盘口价差 ≤5 tick、平仓价对 openPrice ±5%、开仓价对 preclose ±7.5% 且距涨跌停 2 tick、恰 1 手、限频（交易 10/分、查询 60/分）。
 - 每腿证据落盘 `quote_pre_{leg}` → `{leg}_order_raw` → `{leg}_evidence`（fill+trades+positions+account+pre_position）；日志 `recon3_log.jsonl`；CID 前缀 `qs-tc3-`。
 - 每次成交后重跑 `analyze_recon.py && build_report.py` 增量回填；里程碑重发 outputs_sha256 清单。

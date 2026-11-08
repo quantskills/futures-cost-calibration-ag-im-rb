@@ -1,5 +1,5 @@
 {
- "source": "E:\\QUANTSTUDIO\\.audit4\\frozen_backup\\oos_trades.csv",
+ "source": "<AUDIT_ROOT>/audit4\frozen_backup\\oos_trades.csv",
  "n_trades": 134,
  "multiplier": 200.0,
  "tick": 0.2,

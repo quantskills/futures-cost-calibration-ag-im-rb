@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-07T01:22:37",
+ "generated_at": "2026-11-08T20:27:15",
  "prereg": "PREREG_冻结基线.md（冻结 2026-10-31 01:11:30，由输入归档 mtime 与柜台时间戳佐证；文档 mtime 已因审核前勘误变更，见 review/复核报告_v1.md S2-1）+ PREREG_addendum_v2.md（扩展 L5/L6 与 IM/RB，落盘即哈希）",
  "audit_fixes_applied": [
   "F1: L2_recovery 证据入账（tradeId 2148，外部复核 .audit5 发现的漏账成交）",
@@ -506,22 +506,10 @@
   ]
  },
  "slippage": {
-  "n_with_quote": 10,
+  "n_with_quote": 8,
   "all_zero": false,
   "max_abs_ticks": 5.0,
   "detail": [
-   [
-    "2026-10-26 21:05:24",
-    0.0,
-    "night",
-    "AG"
-   ],
-   [
-    "2026-10-27 09:05:29",
-    0.0,
-    "day",
-    "AG"
-   ],
    [
     "2026-10-31 01:11:53",
     1.0,
@@ -964,72 +952,7 @@
   "holdout_complete": true,
   "verdict": "PASS"
  },
- "cost_interval_skipped_months": [
-  "202404",
-  "202405",
-  "202509",
-  "202510",
-  "202511",
-  "202512",
-  "202603",
-  "202605",
-  "202607"
- ],
- "shift_bound_worst": [
-  {
-   "month": "202601",
-   "sess": "all",
-   "price_vwap": "22524.264463350424",
-   "half_spread": "14.60364162737455",
-   "notional_per_lot": 337863.97,
-   "fee_measured_yuan": 34.462,
-   "cost_measured_yuan": 472.5713,
-   "cost_measured_bps": 13.987,
-   "cost_measured_overnight_yuan": 472.5712,
-   "cost_S1_yuan": "455.0024471687493",
-   "cost_S2_yuan": "471.89564551626216",
-   "cost_measured_p10": 155.4797,
-   "cost_measured_p50": 267.7011,
-   "cost_measured_p90": 800.4486,
-   "shift_bound_yuan": 7.63,
-   "roll_valid": "True"
-  },
-  {
-   "month": "202601",
-   "sess": "night",
-   "price_vwap": "22655.55795953001",
-   "half_spread": "17.512192831545068",
-   "notional_per_lot": 339833.37,
-   "fee_measured_yuan": 34.6629,
-   "cost_measured_yuan": 560.0287,
-   "cost_measured_bps": 16.48,
-   "cost_measured_overnight_yuan": 560.0286,
-   "cost_S1_yuan": "542.3574534159995",
-   "cost_S2_yuan": "559.349121885647",
-   "cost_measured_p10": 154.8719,
-   "cost_measured_p50": 201.9087,
-   "cost_measured_p90": 408.4646,
-   "shift_bound_yuan": 7.52,
-   "roll_valid": "True"
-  },
-  {
-   "month": "202601",
-   "sess": "day",
-   "price_vwap": "22354.4022212107",
-   "half_spread": "8.98179765881244",
-   "notional_per_lot": 335316.03,
-   "fee_measured_yuan": 34.2021,
-   "cost_measured_yuan": 303.6561,
-   "cost_measured_bps": 9.056,
-   "cost_measured_overnight_yuan": 303.656,
-   "cost_S1_yuan": "286.21973143028123",
-   "cost_S2_yuan": "302.9855330961892",
-   "cost_measured_p10": 166.0509,
-   "cost_measured_p50": 312.4657,
-   "cost_measured_p90": 843.1675,
-   "shift_bound_yuan": 7.05,
-   "roll_valid": "True"
-  }
- ],
+ "cost_interval_skipped_months": [],
+ "shift_bound_worst": [],
  "holdout_complete": true
 }

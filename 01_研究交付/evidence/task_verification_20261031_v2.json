@@ -3,35 +3,35 @@
         "name":  "QS_TC_ANALYZE",
         "state":  3,
         "next":  "\/Date(1793671200000)\/",
-        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\run_tc_analysis.py\"",
-        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+        "args":  "\"<CLI_HOME>/recon2\\run_tc_analysis.py\"",
+        "wd":  "<CLI_HOME>/recon2"
     },
     {
         "name":  "QS_TC_L2L3",
         "state":  3,
         "next":  "\/Date(1793581500000)\/",
-        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L2L3",
-        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+        "args":  "\"<CLI_HOME>/recon2\\recon2_run.py\" --leg L2L3",
+        "wd":  "<CLI_HOME>/recon2"
     },
     {
         "name":  "QS_TC_L2L3R",
         "state":  3,
         "next":  "\/Date(1793583300000)\/",
-        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L2L3",
-        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+        "args":  "\"<CLI_HOME>/recon2\\recon2_run.py\" --leg L2L3",
+        "wd":  "<CLI_HOME>/recon2"
     },
     {
         "name":  "QS_TC_L4",
         "state":  3,
         "next":  "\/Date(1793624700000)\/",
-        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L4",
-        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+        "args":  "\"<CLI_HOME>/recon2\\recon2_run.py\" --leg L4",
+        "wd":  "<CLI_HOME>/recon2"
     },
     {
         "name":  "QS_TC_L4FB",
         "state":  3,
         "next":  "\/Date(1793668200000)\/",
-        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L4",
-        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+        "args":  "\"<CLI_HOME>/recon2\\recon2_run.py\" --leg L4",
+        "wd":  "<CLI_HOME>/recon2"
     }
 ]

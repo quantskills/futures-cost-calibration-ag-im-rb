@@ -6,7 +6,7 @@
   evidence/L1_*                       L1 夜盘开仓（2026-10-31 手动执行）
   evidence/L2_recovery_*              漏账回执补拉（外部复核 .audit5 F1 整改；tradeId 2148）
   evidence/*_evidence_*.json          recon3 各腿证据包（L5/L6/IM/RB 等，trades 子结构）
-  <HOME>\\<CLI_HOME>\\recon2\\recon2_state.json   recon2 L2/L3/L4 状态（历史兼容）
+  <CLI_HOME>/recon2\\recon2_state.json   recon2 L2/L3/L4 状态（历史兼容）
   ../AG成本校准研究/monthly_cost.csv  研究 A 冻结的月度价差/成本（费率项替换用）
 
 输出（本目录）：

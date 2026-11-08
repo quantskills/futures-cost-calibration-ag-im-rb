@@ -27,7 +27,7 @@ if not os.path.exists(NODE):
 
 def cli(*args, timeout=90):
     assert args[0] in READONLY_OK, f"非白名单命令被拒绝: {args[0]}"
-    env = dict(os.environ, <TRADE_HOME_VAR>=AUTH)
+    env = dict(os.environ, PANDA_TRADE_HOME=AUTH)
     proc = subprocess.run([NODE, CLI, *args, "--json"], capture_output=True, text=True,
                           encoding="utf-8", errors="replace", timeout=timeout, env=env)
     out = (proc.stdout or "").strip()

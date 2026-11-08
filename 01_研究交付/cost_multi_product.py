@@ -9,9 +9,9 @@
 同时并列给出 S1（开万0.5/平今0）与 S2（双边万0.5）作为历史对照。
 
 数据：
-  AG: E:/期货数据/AG/1min_dominant.parquet（与 IM/RB 同源，20211106~20261106 日盘）
-  IM: E:/期货数据/IM/1min_dominant.parquet
-  RB: E:/期货数据/RB/1min_dominant.parquet
+  AG: <DATA_ROOT>/AG/1min_dominant.parquet（与 IM/RB 同源，20211106~20261106 日盘）
+  IM: <DATA_ROOT>/IM/1min_dominant.parquet
+  RB: <DATA_ROOT>/RB/1min_dominant.parquet
 
 输出：cal_cost_multi.csv（品种×月×时段）、cal_cost_multi_summary.json
 """
@@ -22,7 +22,8 @@ import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DATA_ROOT = r"E:\期货数据"
+# 期货分钟数据根目录：优先环境变量 QS_FUTURES_DATA，否则取工作区相对路径 <workspace>/期货数据
+DATA_ROOT = os.environ.get("QS_FUTURES_DATA") or os.path.join(os.path.dirname(HERE), "期货数据")
 
 # 品种口径（乘数/tick：AG/RB 来自 contract-spec+交易所细则；IM 来自 contract-spec 200 + 0.2）
 PRODUCTS = {
@@ -124,7 +125,7 @@ def main():
         json.dump({"generated_for": "官方任务新增研究：跨品种成本区间",
                    "method": "Roll 隐含半价差（同研究 A）+ 柜台实测往返费率",
                    "rate_source": "本研究报告 §6a 实测（AG 万1.02 / IM 万0.48 / RB 万2.02 往返）",
-                   "data": "E:/期货数据/{prod}/1min_dominant.parquet（20211106~20261106 日盘）",
+                   "data": "<DATA_ROOT>/{prod}/1min_dominant.parquet（20211106~20261106 日盘）",
                    "products": summary}, f, ensure_ascii=False, indent=1)
     print("written: cal_cost_multi.csv / cal_cost_multi_summary.json")
 
