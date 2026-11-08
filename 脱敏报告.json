@@ -1,0 +1,45 @@
+{
+ "at": "2026-11-08 17:32:42",
+ "dest": "E:\\QUANTSTUDIO_DELIVERY_TS20261019D6818A",
+ "sections": {
+  "study": {
+   "copied": 81,
+   "scrubbed": 23,
+   "skipped": 13,
+   "bytes": 400920
+  },
+  "audit": {
+   "copied": 12,
+   "scrubbed": 2,
+   "skipped": 15,
+   "bytes": 50482
+  },
+  "platform": {
+   "copied": 5,
+   "scrubbed": 1
+  }
+ },
+ "residual_scan": {
+  "账号": {
+   "rule": "账号",
+   "files": []
+  },
+  "用户名": {
+   "rule": "用户名",
+   "files": []
+  },
+  "CLI路径": {
+   "rule": "CLI路径",
+   "files": []
+  },
+  "竞赛名": {
+   "rule": "竞赛名",
+   "files": []
+  },
+  "本地地址": {
+   "rule": "本地地址",
+   "files": []
+  }
+ },
+ "files": 98
+}

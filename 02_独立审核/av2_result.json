@@ -1,0 +1,40 @@
+{
+ "at": "2026-11-07 01:22:38",
+ "steps": [
+  {
+   "script": "analyze_recon.py",
+   "exit_code": 0,
+   "stdout_head": ":11:53 �� 2026-11-02 09:05:24 today? True gross 3435.0 fees 17.9354 net 3417.0646 | S1bt 3426.294 CALbt 3417.0646\nRT 2026-11-06 10:31:29 �� 2026-11-06 10:51:54 today? True gross -1640.0 fees 62.6544 net -1702.6544 | S1bt -1705.306 CALbt -1702.6544\nRT 2026-11-06 10:35:25 �� 2026-11-06 10:55:49 today? True gross -50.0 fees 6.1418 net -56.1418 | S1bt -51.5215 CALbt -56.1418\nRT 2026-11-06 10:30:54 �� 2026-11-06 21:05:25 today? False gross 300.0 fees 19.1555 net 280.8445 | S1bt 281.22 CALbt 280.8445\n",
+   "stderr_head": ""
+  },
+  {
+   "script": "build_report.py",
+   "exit_code": 0,
+   "stdout_head": "report written: <WORKSPACE>\\AG�ɽ��ɱ�����У׼\\����.md holdout_complete= True\n",
+   "stderr_head": ""
+  },
+  {
+   "script": "build_conditions_check.py",
+   "exit_code": 0,
+   "stdout_head": "written: <WORKSPACE>\\AG�ɽ��ɱ�����У׼\\review\\������������˶Ա�.md\nconditions: {'c1': True, 'c2': True, 'c3': True, 'c4': True} closed: 4\nself-checks failed: none\n",
+   "stderr_head": ""
+  }
+ ],
+ "content_diff": {
+  "compared": 3,
+  "diffs": [
+   {
+    "file": "review/核心完成条件核对表.md",
+    "pos": 2263,
+    "frozen": "## 产物指纹（SHA-256）\n\n| 文件 | SHA-256 |\n| --- | --- |\n| 报告.md | `47c67c744b6e…` |\n| recon_analysis.json | `34f6d44284ec…` |\n|",
+    "rerun": "## 产物指纹（SHA-256）\n\n| 文件 | SHA-256 |\n| --- | --- |\n| 报告.md | `f302be842e59…` |\n| recon_analysis.json | `6b82b9ce8ced…` |\n|"
+   }
+  ]
+ },
+ "metrics": {
+  "n_receipts": 10,
+  "n_holdout": 8,
+  "verdict": "PASS",
+  "holdout_complete": true
+ }
+}

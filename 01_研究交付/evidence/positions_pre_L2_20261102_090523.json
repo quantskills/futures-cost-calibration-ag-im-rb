@@ -1,0 +1,24 @@
+[
+ {
+  "contractCode": "AG2612.SHF",
+  "contractName": "",
+  "position": 1,
+  "tdPosition": 1,
+  "ydPosition": 0,
+  "closable": 1,
+  "avgPrice": 11608,
+  "openPrice": 11608,
+  "currentPositionPrice": 11608,
+  "lastPrice": 11837,
+  "settlement": 1.7976931348623157e+308,
+  "preSettlementPrice": 12374,
+  "margin": 38306.4,
+  "holdingPnl": 3435,
+  "openMarketValue": 174120,
+  "holdingPnlRate": 0.019728,
+  "marketValue": 177555,
+  "roundLot": 15,
+  "direction": "long",
+  "directionText": "澶氬ご"
+ }
+]

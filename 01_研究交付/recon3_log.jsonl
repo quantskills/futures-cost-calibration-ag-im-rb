@@ -1,0 +1,19 @@
+{"at": "2026-11-06T02:13:00", "event": "self_test", "passed": 25, "total": 25, "ok": true, "failed": []}
+{"at": "2026-11-06T02:13:58", "event": "check_only", "quotes": {"ag2612": {"ok": true, "ready": true, "last": 12590, "volume": 411986, "tradeDate": "20261106"}, "im2612": {"ok": true, "ready": true, "last": 6605, "volume": 252866, "tradeDate": "20261105"}, "rb2601": {"ok": true, "ready": false, "last": null, "volume": null, "tradeDate": null}}, "positions_ok": true, "pos_why": null, "n_pos": 0}
+{"at": "2026-11-06T02:18:55", "event": "self_test", "passed": 25, "total": 25, "ok": true, "failed": []}
+{"at": "2026-11-06T02:21:57", "event": "self_test", "passed": 25, "total": 25, "ok": true, "failed": []}
+{"at": "2026-11-06T10:27:55", "event": "check_only", "quotes": {"ag2612": {"ok": true, "ready": true, "last": 12490, "volume": 495032, "tradeDate": "20261106"}, "im2612": {"ok": true, "ready": true, "last": 6521.6, "volume": 100588, "tradeDate": "20261106"}, "rb2701": {"ok": true, "ready": true, "last": 3040, "volume": 493724, "tradeDate": "20261106"}}, "positions_ok": true, "pos_why": null, "n_pos": 0}
+{"at": "2026-11-06T10:30:29", "event": "self_test", "passed": 25, "total": 25, "ok": true, "failed": []}
+{"at": "2026-11-06T10:31:03", "event": "fill", "leg": "L5", "price": 12510, "fee": 9.5701, "time": "2026-11-06 10:30:54", "via_recovery": false}
+{"at": "2026-11-06T10:31:11", "event": "abort", "leg": "R1", "why": "outside_session_window"}
+{"at": "2026-11-06T10:31:31", "event": "fill", "leg": "I1", "price": 6530.6, "fee": 31.3469, "time": "2026-11-06 10:31:29", "via_recovery": false}
+{"at": "2026-11-06T10:31:31", "event": "wait_before_close", "seconds": 1200}
+{"at": "2026-11-06T10:34:58", "event": "self_test", "passed": 25, "total": 25, "ok": true, "failed": []}
+{"at": "2026-11-06T10:35:27", "event": "fill", "leg": "R1", "price": 3043, "fee": 3.0734, "time": "2026-11-06 10:35:25", "via_recovery": false}
+{"at": "2026-11-06T10:35:27", "event": "wait_before_close", "seconds": 1200}
+{"at": "2026-11-06T10:52:04", "event": "fill", "leg": "I2", "price": 6522.4, "fee": 31.3075, "time": "2026-11-06 10:51:54", "via_recovery": false}
+{"at": "2026-11-06T10:55:51", "event": "fill", "leg": "R2", "price": 3038, "fee": 3.0684, "time": "2026-11-06 10:55:49", "via_recovery": false}
+{"at": "2026-11-06T11:01:02", "event": "self_test", "passed": 25, "total": 25, "ok": true, "failed": []}
+{"at": "2026-11-06T17:05:06", "event": "self_test", "passed": 31, "total": 31, "ok": true, "failed": []}
+{"at": "2026-11-06T21:05:25", "event": "fill", "leg": "L6", "price": 12530, "fee": 9.5854, "time": "2026-11-06 21:05:25", "via_recovery": false}
+{"at": "2026-11-07T01:25:50", "event": "self_test", "passed": 31, "total": 31, "ok": true, "failed": []}

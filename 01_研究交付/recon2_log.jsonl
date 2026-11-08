@@ -1,0 +1,14 @@
+{"at": "2026-10-31T01:14:01", "event": "self_test", "passed": 2, "total": 2, "ok": true}
+{"at": "2026-10-31T01:14:22", "event": "check_only", "fresh": true, "why": "fresh", "positions_ok": true, "pos_why": null, "n_pos": 1, "last": 11593, "td": "20261102"}
+{"at": "2026-10-31T01:23:51", "event": "self_test", "passed": 2, "total": 2, "ok": true}
+{"at": "2026-10-31T07:10:18", "event": "self_test", "passed": 2, "total": 2, "ok": true}
+{"at": "2026-10-31T07:14:16", "event": "self_test", "passed": 13, "total": 14, "ok": false, "failed": ["cid_unique"]}
+{"at": "2026-10-31T07:14:23", "event": "self_test", "passed": 13, "total": 14, "ok": false, "failed": ["cid_unique"]}
+{"at": "2026-10-31T07:14:43", "event": "self_test", "passed": 14, "total": 14, "ok": true, "failed": []}
+{"at": "2026-10-31T09:34:10", "event": "self_test", "passed": 14, "total": 14, "ok": true, "failed": []}
+{"at": "2026-10-31T09:37:15", "event": "self_test", "passed": 14, "total": 14, "ok": true, "failed": []}
+{"at": "2026-10-31T09:40:24", "event": "self_test", "passed": 14, "total": 14, "ok": true, "failed": []}
+{"at": "2026-11-02T09:05:23", "event": "abort", "leg": "L2", "why": "order_failed", "resp": {"ok": false, "error": {"code": "unparsable", "message": ""}}}
+{"at": "2026-11-02T09:35:22", "event": "abort", "leg": "L2", "why": "no_position", "maybe_already_closed": false, "prev_leg": "L1", "prev_fill_time": "2026-10-31 01:11:53"}
+{"at": "2026-11-02T21:05:01", "event": "abort", "leg": "L4", "why": "quote_not_ready"}
+{"at": "2026-11-03T09:10:26", "event": "abort", "leg": "L4", "why": "no_position", "maybe_already_closed": false, "prev_leg": "L3", "prev_fill_time": null}

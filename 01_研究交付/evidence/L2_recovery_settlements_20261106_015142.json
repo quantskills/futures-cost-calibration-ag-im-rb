@@ -1,0 +1,82 @@
+{
+ "_provenance": "外部复核 .audit5 F1 整改补拉（只读）；漏账成交 tradeId=2148 2026-11-02 09:05:24 平多 @11837 费 9.0553，clientOrderId=qs-tc-l2-20261102090523-1",
+ "_pulled_at": "20261106_015142",
+ "resp": {
+  "ok": true,
+  "data": {
+   "contestId": "<contest>",
+   "playerId": "ACC-XXXX",
+   "items": [
+    {
+     "settleDate": "2026-11-05",
+     "dailyPnl": 0,
+     "dailyReturn": 0,
+     "cumNav": 1.00072741,
+     "maxDrawdown": 0,
+     "commission": 0,
+     "cumulativePnl": 3637.06
+    },
+    {
+     "settleDate": "2026-11-04",
+     "dailyPnl": 0,
+     "dailyReturn": 0,
+     "cumNav": 1.00072741,
+     "maxDrawdown": 0,
+     "commission": 0,
+     "cumulativePnl": 3637.06
+    },
+    {
+     "settleDate": "2026-11-03",
+     "dailyPnl": 0,
+     "dailyReturn": 0,
+     "cumNav": 1.00072741,
+     "maxDrawdown": 0,
+     "commission": 0,
+     "cumulativePnl": 3637.06
+    },
+    {
+     "settleDate": "2026-11-02",
+     "dailyPnl": 3417.06,
+     "dailyReturn": 0.00068338,
+     "cumNav": 1.00072741,
+     "maxDrawdown": 0,
+     "commission": 17.94,
+     "cumulativePnl": 3637.06
+    },
+    {
+     "settleDate": "2026-10-30",
+     "dailyPnl": 0,
+     "dailyReturn": 0,
+     "cumNav": 1.000044,
+     "maxDrawdown": 0,
+     "commission": 0,
+     "cumulativePnl": 220
+    }
+   ],
+   "total": 5,
+   "limit": 5,
+   "fromDate": null,
+   "toDate": null
+  },
+  "meta": {
+   "update": {
+    "available": false,
+    "mustNotifyUser": false,
+    "cli": {
+     "currentVersion": "0.1.24",
+     "latestVersion": "0.1.24",
+     "checkStatus": "ok",
+     "updateAvailable": false,
+     "command": "panda update --yes"
+    },
+    "skill": {
+     "latestVersion": "0.6.7",
+     "checkStatus": "ok",
+     "installations": [],
+     "updateAvailable": false
+    },
+    "message": null
+   }
+  }
+ }
+}

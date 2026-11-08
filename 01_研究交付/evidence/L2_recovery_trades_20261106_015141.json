@@ -1,0 +1,92 @@
+{
+ "_provenance": "外部复核 .audit5 F1 整改补拉（只读）；漏账成交 tradeId=2148 2026-11-02 09:05:24 平多 @11837 费 9.0553，clientOrderId=qs-tc-l2-20261102090523-1",
+ "_pulled_at": "20261106_015141",
+ "resp": {
+  "ok": true,
+  "data": [
+   {
+    "id": "6ae7e1d5d3d67adfc1c690a2",
+    "tradeId": "2148",
+    "orderId": "0-1977350807215744725069",
+    "contractCode": "AG2612.SHF",
+    "exchange": "SHF",
+    "volume": 1,
+    "price": 11837,
+    "cost": 9.0553,
+    "tradeTime": "2026-11-02 09:05:24",
+    "executionSource": "agent",
+    "executionSourceText": "Agent",
+    "tradingMode": "agent",
+    "tradingModeLabel": "Agent",
+    "tradeSource": "agent",
+    "tradeSourceText": "Agent",
+    "orderSource": "agent",
+    "orderSourceText": "Agent",
+    "isAgent": true,
+    "isForcedLiquidation": false,
+    "liquidationLabel": "",
+    "liquidationReason": "",
+    "liquidationBatchId": "",
+    "side": "sell",
+    "sideText": "卖出",
+    "offset": "close",
+    "offsetText": "平仓",
+    "tradeDirection": "close_long",
+    "tradeDirectionText": "平多"
+   },
+   {
+    "id": "6ae4cfdad3d67adfc1cd4c75",
+    "tradeId": "1854",
+    "orderId": "0-1977350807215543514050",
+    "contractCode": "AG2612.SHF",
+    "exchange": "SHF",
+    "volume": 1,
+    "price": 11608,
+    "cost": 8.8801,
+    "tradeTime": "2026-10-31 01:11:53",
+    "executionSource": "agent",
+    "executionSourceText": "Agent",
+    "tradingMode": "agent",
+    "tradingModeLabel": "Agent",
+    "tradeSource": "agent",
+    "tradeSourceText": "Agent",
+    "orderSource": "agent",
+    "orderSourceText": "Agent",
+    "isAgent": true,
+    "isForcedLiquidation": false,
+    "liquidationLabel": "",
+    "liquidationReason": "",
+    "liquidationBatchId": "",
+    "side": "buy",
+    "sideText": "买入",
+    "offset": "open",
+    "offsetText": "开仓",
+    "tradeDirection": "open_long",
+    "tradeDirectionText": "开多"
+   }
+  ],
+  "meta": {
+   "hasMore": false,
+   "count": 2,
+   "nextLastId": null,
+   "update": {
+    "available": false,
+    "mustNotifyUser": false,
+    "cli": {
+     "currentVersion": "0.1.24",
+     "latestVersion": "0.1.24",
+     "checkStatus": "ok",
+     "updateAvailable": false,
+     "command": "panda update --yes"
+    },
+    "skill": {
+     "latestVersion": "0.6.7",
+     "checkStatus": "ok",
+     "installations": [],
+     "updateAvailable": false
+    },
+    "message": null
+   }
+  }
+ }
+}

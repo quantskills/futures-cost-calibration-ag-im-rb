@@ -1,0 +1,34 @@
+{
+ "ok": true,
+ "data": {
+  "symbol": "IM2612.CFE",
+  "contractMultiplier": 200,
+  "margin": {
+   "longMarginRatioByMoney": 0.12,
+   "shortMarginRatioByMoney": 0.12,
+   "longMarginByVolume": 0,
+   "shortMarginByVolume": 0
+  },
+  "lastTradeDate": "20261218"
+ },
+ "meta": {
+  "update": {
+   "available": false,
+   "mustNotifyUser": false,
+   "cli": {
+    "currentVersion": "0.1.24",
+    "latestVersion": "0.1.24",
+    "checkStatus": "ok",
+    "updateAvailable": false,
+    "command": "panda update --yes"
+   },
+   "skill": {
+    "latestVersion": "0.6.7",
+    "checkStatus": "ok",
+    "installations": [],
+    "updateAvailable": false
+   },
+   "message": null
+  }
+ }
+}

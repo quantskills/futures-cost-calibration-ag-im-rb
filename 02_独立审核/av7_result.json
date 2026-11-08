@@ -1,0 +1,284 @@
+{
+ "at": "2026-11-07 01:29:47",
+ "n_receipts_audit": 10,
+ "R1_formula_all_match": true,
+ "R1_formula_detail": [
+  {
+   "tid": "253",
+   "prod": "AG",
+   "leg": "open",
+   "rate_bp": 0.51,
+   "pred": 9.9924,
+   "actual": 9.9924,
+   "match": true
+  },
+  {
+   "tid": "3589",
+   "prod": "AG",
+   "leg": "close_today",
+   "rate_bp": 0.51,
+   "pred": 10.0047,
+   "actual": 10.0047,
+   "match": true
+  },
+  {
+   "tid": "1854",
+   "prod": "AG",
+   "leg": "open",
+   "rate_bp": 0.51,
+   "pred": 8.8801,
+   "actual": 8.8801,
+   "match": true
+  },
+  {
+   "tid": "2148",
+   "prod": "AG",
+   "leg": "close_today",
+   "rate_bp": 0.51,
+   "pred": 9.0553,
+   "actual": 9.0553,
+   "match": true
+  },
+  {
+   "tid": "3466",
+   "prod": "AG",
+   "leg": "open",
+   "rate_bp": 0.51,
+   "pred": 9.5701,
+   "actual": 9.5701,
+   "match": true
+  },
+  {
+   "tid": "3483",
+   "prod": "IM",
+   "leg": "open",
+   "rate_bp": 0.24,
+   "pred": 31.3469,
+   "actual": 31.3469,
+   "match": true
+  },
+  {
+   "tid": "3532",
+   "prod": "RB",
+   "leg": "open",
+   "rate_bp": 1.01,
+   "pred": 3.0734,
+   "actual": 3.0734,
+   "match": true
+  },
+  {
+   "tid": "3895",
+   "prod": "IM",
+   "leg": "close_today",
+   "rate_bp": 0.24,
+   "pred": 31.3075,
+   "actual": 31.3075,
+   "match": true
+  },
+  {
+   "tid": "3990",
+   "prod": "RB",
+   "leg": "close_today",
+   "rate_bp": 1.01,
+   "pred": 3.0684,
+   "actual": 3.0684,
+   "match": true
+  },
+  {
+   "tid": "210",
+   "prod": "AG",
+   "leg": "close_yesterday",
+   "rate_bp": 0.51,
+   "pred": 9.5854,
+   "actual": 9.5854,
+   "match": true
+  }
+ ],
+ "R2_legs": {
+  "253": {
+   "prod": "AG",
+   "leg": "open",
+   "td": "20261027"
+  },
+  "3589": {
+   "prod": "AG",
+   "leg": "close_today",
+   "td": "20261027"
+  },
+  "1854": {
+   "prod": "AG",
+   "leg": "open",
+   "td": "20261102"
+  },
+  "2148": {
+   "prod": "AG",
+   "leg": "close_today",
+   "td": "20261102"
+  },
+  "3466": {
+   "prod": "AG",
+   "leg": "open",
+   "td": "20261106"
+  },
+  "3483": {
+   "prod": "IM",
+   "leg": "open",
+   "td": "20261106"
+  },
+  "3532": {
+   "prod": "RB",
+   "leg": "open",
+   "td": "20261106"
+  },
+  "3895": {
+   "prod": "IM",
+   "leg": "close_today",
+   "td": "20261106"
+  },
+  "3990": {
+   "prod": "RB",
+   "leg": "close_today",
+   "td": "20261106"
+  },
+  "210": {
+   "prod": "AG",
+   "leg": "close_yesterday",
+   "td": "20261109"
+  }
+ },
+ "R3_roundtrips": [
+  {
+   "product": "AG",
+   "open": "2026-10-26 21:05:24",
+   "close": "2026-10-27 09:05:29",
+   "gross": 240.0,
+   "fees": 19.9971,
+   "net_receipt": 220.0029,
+   "net_CAL": 220.0029,
+   "net_S1": 230.2035
+  },
+  {
+   "product": "AG",
+   "open": "2026-10-31 01:11:53",
+   "close": "2026-11-02 09:05:24",
+   "gross": 3435.0,
+   "fees": 17.9354,
+   "net_receipt": 3417.0646,
+   "net_CAL": 3417.0646,
+   "net_S1": 3426.294
+  },
+  {
+   "product": "IM",
+   "open": "2026-11-06 10:31:29",
+   "close": "2026-11-06 10:51:54",
+   "gross": -1640.0,
+   "fees": 62.6544,
+   "net_receipt": -1702.6544,
+   "net_CAL": -1702.6544,
+   "net_S1": -1705.306
+  },
+  {
+   "product": "RB",
+   "open": "2026-11-06 10:35:25",
+   "close": "2026-11-06 10:55:49",
+   "gross": -50.0,
+   "fees": 6.1418,
+   "net_receipt": -56.1418,
+   "net_CAL": -56.1418,
+   "net_S1": -51.5215
+  },
+  {
+   "product": "AG",
+   "open": "2026-11-06 10:30:54",
+   "close": "2026-11-06 21:05:25",
+   "gross": 300.0,
+   "fees": 19.1555,
+   "net_receipt": 280.8445,
+   "net_CAL": 280.8445,
+   "net_S1": 281.22
+  }
+ ],
+ "R3_vs_frozen": [
+  {
+   "open": "2026-10-26 21:05:24",
+   "product": "AG",
+   "net_frozen": 220.0029,
+   "net_audit": 220.0029,
+   "match": true
+  },
+  {
+   "open": "2026-10-31 01:11:53",
+   "product": "AG",
+   "net_frozen": 3417.0646,
+   "net_audit": 3417.0646,
+   "match": true
+  },
+  {
+   "open": "2026-11-06 10:31:29",
+   "product": "IM",
+   "net_frozen": -1702.6544,
+   "net_audit": -1702.6544,
+   "match": true
+  },
+  {
+   "open": "2026-11-06 10:35:25",
+   "product": "RB",
+   "net_frozen": -56.1418,
+   "net_audit": -56.1418,
+   "match": true
+  },
+  {
+   "open": "2026-11-06 10:30:54",
+   "product": "AG",
+   "net_frozen": 280.8445,
+   "net_audit": 280.8445,
+   "match": true
+  }
+ ],
+ "R4_settlement": [
+  {
+   "close_day": "20261027",
+   "net": 220.0029,
+   "fees": 19.9971,
+   "settle_pnl": 220,
+   "settle_com": 20,
+   "net_err": 0.0029,
+   "com_2dp_ok": true,
+   "pass": true
+  },
+  {
+   "close_day": "20261102",
+   "net": 3417.0646,
+   "fees": 17.9354,
+   "settle_pnl": 3417.06,
+   "settle_com": 17.94,
+   "net_err": 0.0046,
+   "com_2dp_ok": true,
+   "pass": true
+  },
+  {
+   "close_day": "20261106",
+   "net": -1702.6544,
+   "fees": 62.6544,
+   "note": "结算单未生成（待该交易日结算）"
+  },
+  {
+   "close_day": "20261106",
+   "net": -56.1418,
+   "fees": 6.1418,
+   "note": "结算单未生成（待该交易日结算）"
+  },
+  {
+   "close_day": "20261109",
+   "net": 280.8445,
+   "fees": 19.1555,
+   "note": "结算单未生成（待该交易日结算）"
+  }
+ ],
+ "R5_loo": {
+  "AG": 0.0,
+  "IM": 0.0,
+  "RB": 0.0016
+ },
+ "verdict_frozen": "PASS"
+}

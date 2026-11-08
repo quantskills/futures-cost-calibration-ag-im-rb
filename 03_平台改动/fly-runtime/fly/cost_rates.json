@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "purpose": "柜台实测期货手续费的本地费率表；供 fly.trade_filters.cost_estimate 在 settings 未提供费率参数时回落使用。",
+    "source": "AG成交成本对账校准 研究（QuantStudio + PandaAI 模拟柜台 contest-cli；账户 ACC-XXXX）",
+    "method": "逐笔成交回执反解：rate = cost / (price × contractMultiplier)；4 位小数舍入签名 round(价×乘数×rate, 4)",
+    "measured_at": "2026-11-06",
+    "n_receipts": {"AG": 5, "IM": 2, "RB": 2},
+    "verification": "跨腿留一法独立检验误差 AG 0.0000% / IM 0.0000% / RB 0.0016%",
+    "slippage": "1 手市价 IOC 未观测到超出顶档的执行成本（9 笔中 6 笔有委托内嵌行情，5 笔等于顶档、1 笔为陈旧缓存）；本表 slippage_ticks 取 0 为实测档，仅限 1 手口径",
+    "boundary": "模拟柜台口径，不推断真实交易所/期货公司费率；仅 1 手；不估计大单市场冲击",
+    "disclaimer": "此表用于成本门禁的估算输入，不作为收益保证；费率可能随柜台调整，使用前应重新测量"
+  },
+  "rates": {
+    "ag": {
+      "name": "白银",
+      "exchange": "SHF",
+      "contract_multiplier": 15,
+      "price_tick": 1.0,
+      "commission": 5.1e-05,
+      "commission_close": 5.1e-05,
+      "commission_close_today": 5.1e-05,
+      "slippage_ticks": 0,
+      "n_receipts": 5,
+      "prices_observed": [13062, 13078, 11608, 11837, 12510]
+    },
+    "im": {
+      "name": "中证1000股指",
+      "exchange": "CFE",
+      "contract_multiplier": 200,
+      "price_tick": 0.2,
+      "commission": 2.4e-05,
+      "commission_close": 2.4e-05,
+      "commission_close_today": 2.4e-05,
+      "slippage_ticks": 0,
+      "n_receipts": 2,
+      "prices_observed": [6530.6, 6522.4],
+      "note": "实测平今与开仓同档，与公示口径万2.3 不符（按公示回测平今腿将高估 9.6 倍）"
+    },
+    "rb": {
+      "name": "螺纹钢",
+      "exchange": "SHF",
+      "contract_multiplier": 10,
+      "price_tick": 1.0,
+      "commission": 1.01e-04,
+      "commission_close": 1.01e-04,
+      "commission_close_today": 1.01e-04,
+      "slippage_ticks": 0,
+      "n_receipts": 2,
+      "prices_observed": [3043, 3038]
+    }
+  }
+}

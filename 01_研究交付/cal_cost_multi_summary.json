@@ -1,0 +1,73 @@
+{
+ "generated_for": "官方任务新增研究：跨品种成本区间",
+ "method": "Roll 隐含半价差（同研究 A）+ 柜台实测往返费率",
+ "rate_source": "本研究报告 §6a 实测（AG 万1.02 / IM 万0.48 / RB 万2.02 往返）",
+ "data": "E:/期货数据/{prod}/1min_dominant.parquet（20211106~20261106 日盘）",
+ "products": {
+  "AG": {
+   "multiplier": 15.0,
+   "tick": 1.0,
+   "rate_rt_bp": 1.02,
+   "n_months_total": 61,
+   "n_months_roll_valid": 53,
+   "invalid_months": [
+    "202404",
+    "202405",
+    "202509",
+    "202510",
+    "202511",
+    "202603",
+    "202605",
+    "202607"
+   ],
+   "median_cost_yuan": 27.13328316245299,
+   "p10_cost_yuan": 21.45537110695473,
+   "p90_cost_yuan": 66.52901777363842,
+   "median_cost_bps": 3.020833852904953,
+   "median_S1_yuan": 21.984028974926375,
+   "median_S2_yuan": 27.00639452671229,
+   "median_half_spread": 0.6045979331995589
+  },
+  "IM": {
+   "multiplier": 200.0,
+   "tick": 0.2,
+   "rate_rt_bp": 0.48,
+   "n_months_total": 51,
+   "n_months_roll_valid": 41,
+   "invalid_months": [
+    "202207",
+    "202310",
+    "202412",
+    "202501",
+    "202504",
+    "202505",
+    "202509",
+    "202602",
+    "202605",
+    "202607"
+   ],
+   "median_cost_yuan": 334.69216658498215,
+   "p10_cost_yuan": 151.00174756062685,
+   "p90_cost_yuan": 791.5564120851848,
+   "median_cost_bps": 2.6241597996893753,
+   "median_S1_yuan": 337.30938192443415,
+   "median_S2_yuan": 403.8475550285256,
+   "median_half_spread": 0.6796974960953345
+  },
+  "RB": {
+   "multiplier": 10.0,
+   "tick": 1.0,
+   "rate_rt_bp": 2.02,
+   "n_months_total": 61,
+   "n_months_roll_valid": 61,
+   "invalid_months": [],
+   "median_cost_yuan": 20.6011884696615,
+   "p10_cost_yuan": 16.740780080435243,
+   "p90_cost_yuan": 27.809324236649054,
+   "median_cost_bps": 5.7271899849749826,
+   "median_S1_yuan": 14.97832918366297,
+   "median_S2_yuan": 16.8505066842802,
+   "median_half_spread": 0.6586417184198581
+  }
+ }
+}

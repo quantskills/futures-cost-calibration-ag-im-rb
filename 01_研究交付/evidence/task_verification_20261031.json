@@ -1,0 +1,26 @@
+[
+    {
+        "name":  "QS_TC_L2L3",
+        "state":  3,
+        "next":  "\/Date(1793581500000)\/",
+        "exec":  "<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L2L3",
+        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+    },
+    {
+        "name":  "QS_TC_L4",
+        "state":  3,
+        "next":  "\/Date(1793624700000)\/",
+        "exec":  "<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L4",
+        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+    },
+    {
+        "name":  "QS_TC_L4FB",
+        "state":  3,
+        "next":  "\/Date(1793668200000)\/",
+        "exec":  "<HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "args":  "\"<HOME>\\<CLI_HOME>\\recon2\\recon2_run.py\" --leg L4",
+        "wd":  "<HOME>\\<CLI_HOME>\\recon2"
+    }
+]

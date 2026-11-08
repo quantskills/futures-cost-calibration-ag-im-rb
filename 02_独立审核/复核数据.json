@@ -1,0 +1,143 @@
+{
+ "at": "2026-11-07 01:33:39",
+ "checks": [
+  {
+   "id": "A1",
+   "name": "v13 冻结核查（22 文件逐位）",
+   "result": "22/22 一致，不一致 0",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A2",
+   "name": "主链重跑（analyze→report→check）",
+   "result": "三脚本 exit 0；n_receipts=10、verdict=PASS、holdout_complete=True 复现；内容比对仅 1 处差异=核对表内嵌指纹段（引用带时间戳文件所致，数据零差异）",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A3",
+   "name": "三品种成本区间重跑（cost_multi_product）",
+   "result": "exit 0（~13s）；cal_cost_multi.csv 与 _summary.json 与冻结版**字节级一致**",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A4",
+   "name": "IM 重定价重跑（xcheck_im_repricing）",
+   "result": "exit 0（~5s）；xcheck_im_repricing.json 与冻结版**字节级一致**（含 −20,757.64 精确复现）",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A5",
+   "name": "执行器自检（recon3 --self-test）",
+   "result": "31/31 通过（12.8s，含 F4 恢复路径 mock 与交易日口径用例）",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A6",
+   "name": "平台测试（pytest 全量 + tsc）",
+   "result": "106 passed + 26 subtests（14.6s）；tsc --noEmit 零错误",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A7",
+   "name": "独立复算（审核员自实现，不 import 被审代码）",
+   "result": "10 笔回执公式全命中；L6 独立判定 close_yesterday/交易日 20261109 ✓；5 个往返净利与冻结值逐一相等（含 280.8445）；结算 2 通过 + 3 待结算单；留一 AG 0.0/IM 0.0/RB 0.0016%",
+   "verdict": "PASS"
+  },
+  {
+   "id": "A8",
+   "name": "柜台只读重拉（防篡改 + 状态核对）",
+   "result": "10/10 笔逐字段一致（price/volume/cost/tradeTime/side/offset）；持仓为空 ✓；账户 totalProfit 5,002,159.10 与回执级推算 5,002,159.108 差 0.008 元（取整级）",
+   "verdict": "PASS"
+  }
+ ],
+ "findings": [
+  {
+   "id": "F-A1",
+   "level": "P3",
+   "title": "核对表内嵌带时间戳文件的 SHA-256，跨重跑不字节稳定",
+   "detail": "review/核心完成条件核对表.md 的'产物指纹'段引用 报告.md/recon_analysis.json 的哈希，而这两者内嵌生成时间戳 → 任何重跑都会改变指纹段。数据内容零差异（av2 剥时间戳比对证实）。",
+   "fix": "指纹改为'剥时间戳后哈希'，或指纹表自身豁免出比对"
+  },
+  {
+   "id": "F-A2",
+   "level": "P3",
+   "title": "结算归因待回填（3 笔）",
+   "detail": "IM/RB 往返（交易日 20261106）与 AG L5→L6 往返（交易日 20261109）的结算单尚未生成（柜台在交易日后生成）。账户级对账已闭合（差 0.008 元），逐日归因待 11-09 晚间结算单。",
+   "fix": "11-10 重跑 analyze_recon 自动回填 settlement_checks"
+  },
+  {
+   "id": "F-A3",
+   "level": "P3（审核工具）",
+   "title": "审核工具两处自身问题（非被审问题）",
+   "detail": "① runner.py 打印含替换字符的 npx 输出时 GBK 崩溃（改直跑+落盘记录）；② av7 首版遗漏被审的两条注册规则（IM/RB 自校准、AG 平昨 holdout_measured 回落），修正后与被审口径一致——如实记录审核员曾犯错，修正后结果不受影响。",
+   "fix": "已修正；av7_result.json 为修正后输出"
+  }
+ ],
+ "qv": {
+  "Q": {
+   "score": 90,
+   "note": "v13 全量复现（脚本级字节一致/数据级剥时间戳一致）；独立复算 8/8 通过；证据链 10/10 防篡改；平台测试全绿。扣分项仅 P3×2（核对表自引用、结算归因待回填）"
+  },
+  "V": {
+   "score": 1.0,
+   "note": ".audit5 设定的 V=1.00 路径已全部走完：①tid2148 入账（holdout n=2）②平昨腿实测进校准且'平昨=开仓'假设检验通过（万0.51，n=1，跨腿留一 0.0%）③四道门槛全绿 verdict=PASS。条件：结论限于模拟柜台 1 手口径，费率恒定性的外推仍以 10 笔/5 价位/3 品种为限"
+  },
+  "三大裁定落实": {
+   "①V 评分": "0.80 → 1.00（路径走完，本轮审核独立复核通过）",
+   "②S2-1 定性": "维持'可由外部时间戳佐证的程序瑕疵'（.audit5 裁定，本轮无新证据推翻）",
+   "③平昨验收": "已闭环——L6 实测进校准、假设检验通过、四门槛全绿"
+  }
+ },
+ "run_log_steps": [
+  {
+   "step": "av0_av1",
+   "exit": 0,
+   "ms": 957
+  },
+  {
+   "step": "av2",
+   "exit": 0,
+   "ms": 473
+  },
+  {
+   "step": "av3_av4",
+   "exit": 0,
+   "ms": 18599
+  },
+  {
+   "step": "av5_selftest",
+   "exit": 0,
+   "ms": 128097
+  },
+  {
+   "step": "av6_pytest",
+   "exit": 0,
+   "ms": 17259
+  },
+  {
+   "step": "av6_tsc",
+   "exit": 0,
+   "ms": 25
+  },
+  {
+   "step": "av6_tsc",
+   "exit": 0,
+   "ms": null
+  },
+  {
+   "step": "av7",
+   "exit": 1,
+   "ms": 77
+  },
+  {
+   "step": "av7",
+   "exit": 0,
+   "ms": 166
+  },
+  {
+   "step": "av8",
+   "exit": 0,
+   "ms": 4199
+  }
+ ]
+}

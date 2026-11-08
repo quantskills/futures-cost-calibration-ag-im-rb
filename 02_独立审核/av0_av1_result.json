@@ -1,0 +1,10 @@
+{
+ "at": "2026-11-07 01:22:01",
+ "snapshot_robocopy_exit": 1,
+ "v13_check": {
+  "n": 22,
+  "match": 22,
+  "mismatch": []
+ },
+ "snapshot_files": 95
+}

@@ -1,0 +1,35 @@
+{
+ "at": "2026-11-07 01:23:12",
+ "steps": [
+  {
+   "script": "cost_multi_product.py",
+   "exit_code": 0,
+   "tail": "AG: valid 53/61 months  median 27.13 Ԫ/�� P10-P90 21.46-66.53\nIM: valid 41/51 months  median 334.69 Ԫ/�� P10-P90 151.00-791.56\nRB: valid 61/61 months  median 20.60 Ԫ/�� P10-P90 16.74-27.81\nwritten: cal_cost_multi.csv / cal_cost_multi_summary.json\n"
+  },
+  {
+   "script": "xcheck_im_repricing.py",
+   "exit_code": 0,
+   "tail": "total_slip0\": 53436.74, \"delta_total_slip1\": 42716.74, \"breakeven_slip_ticks_measured_fee\": 3.05, \"caveats\": [\"��������Ӽ��гɱ������ֵ���Ǳ��ű�ʵ�ܣ�Sharpe �Է��ʷ����ԣ�\", \"ë���汾����������.audit4 ��¼ k=1 ��ɱ� Sharpe 95%CI �� 0���� ���ŷ�ת�����ڲ�����Ч\", \"�����̨ʵ����� �� ���������ʣ�'ִ�г��δ�۲⵽' �� '�ܻ���=0'\"]}\n"
+  }
+ ],
+ "compare": [
+  {
+   "file": "cal_cost_multi.csv",
+   "frozen": "22a448d61e16",
+   "rerun": "22a448d61e16",
+   "byte_identical": true
+  },
+  {
+   "file": "cal_cost_multi_summary.json",
+   "frozen": "e4dcec89a473",
+   "rerun": "e4dcec89a473",
+   "byte_identical": true
+  },
+  {
+   "file": "xcheck_im_repricing.json",
+   "frozen": "331338b4bf42",
+   "rerun": "331338b4bf42",
+   "byte_identical": true
+  }
+ ]
+}

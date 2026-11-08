@@ -1,0 +1,126 @@
+{
+ "at": "2026-11-07 01:31:00",
+ "n_archived": 10,
+ "n_server_trades": 10,
+ "tamper_check": {
+  "all_match": true,
+  "rows": [
+   {
+    "tid": "3589",
+    "src": "calib",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "253",
+    "src": "calib",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "1854",
+    "src": "L1",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "2148",
+    "src": "L2rec",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "3483",
+    "src": "I1",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "3466",
+    "src": "I1",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "3895",
+    "src": "I2",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "3532",
+    "src": "I2",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "210",
+    "src": "L6",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   },
+   {
+    "tid": "3990",
+    "src": "L6",
+    "on_server": true,
+    "price_match": true,
+    "volume_match": true,
+    "cost_match": true,
+    "tradeTime_match": true,
+    "side_match": true,
+    "offset_match": true
+   }
+  ]
+ },
+ "positions_now": [],
+ "positions_empty": true,
+ "account_totalProfit": 5002159.1,
+ "account_tradeDate": "20261109",
+ "expected_totalProfit": 5003637.06,
+ "account_match": false
+}
